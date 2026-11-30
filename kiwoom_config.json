@@ -1,0 +1,21 @@
+{
+ "profile": "quant_bin",
+ "exchange": "NASDAQ",
+ "arm_file": "nq30_arm.txt",
+ "stop_files": [
+  "~/stock_quant/STOP",
+  "STOP",
+  "STOP_NQ30"
+ ],
+ "max_order_notional_usd": 30000,
+ "order_cli_verified": true,
+ "sell_cli_verified": true,
+ "avg_cost_field": "frgn_stk_book_uv",
+ "timeout_sec": 45,
+ "reserve_usd": 600,
+ "exec_mode": "loc_close",
+ "loc_limit_pct": 0.05,
+ "sell_buffer": 0.01,
+ "max_new_b1_per_day": 2,
+ "run_before_close_min": 25
+}
